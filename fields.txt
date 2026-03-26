@@ -1,0 +1,8 @@
+First Name* -> entry.2079112163
+Last Name* -> entry.1934037846
+Email* -> entry.1755857086
+Phone* -> entry.915050141
+Highest Qualification -> entry.898348432
+Preferred Study Destination -> entry.1155689725
+Purpose of Enquiry* -> entry.1659024067
+Message -> entry.2021484639
